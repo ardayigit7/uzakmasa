@@ -15,4 +15,5 @@
   var s=document.createElement('script'); s.src='/app-core.js?v=15'; s.async=false; document.body.appendChild(s);
   var t=document.createElement('script'); t.src='/term-fix.js?v=151'; t.async=false; document.body.appendChild(t);
   var u=document.createElement('script'); u.src='/ui.js?v=16'; u.async=false; document.body.appendChild(u);
+  var j=document.createElement('script'); j.src='/jarvis.js?v=1'; j.async=false; document.body.appendChild(j);
 })();
