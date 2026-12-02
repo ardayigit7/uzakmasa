@@ -1,0 +1,5 @@
+{
+  "name": "uzakmasa-web",
+  "private": true,
+  "dependencies": { "@google/genai": "^1.0.0" }
+}
